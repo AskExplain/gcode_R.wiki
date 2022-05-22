@@ -2,9 +2,9 @@ Generative Encoders... what are they?
 
 ***
 
-> > > Generative is the descriptive act of generating new phenomena. So, given any model it would be possible to generate new information as data points!
+Generative is the descriptive act of generating new phenomena. So, given any model it would be possible to generate new information as data points!
 
-> > > And Encoder? Datasets are a representation of the observed phenomena. Codes are a representation of the Dataset. Encoders extract the relevant information from a Dataset and represents it as a Code.
+And Encoder? Datasets are a representation of the observed phenomena. Codes are a representation of the Dataset. Encoders extract the relevant information from a Dataset and represents it as a Code.
 
 ***
 
